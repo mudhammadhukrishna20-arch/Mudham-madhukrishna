@@ -1,0 +1,4 @@
+#find the index of the first occurrence of an elements
+fruits=('apple','banana','mango','apple')
+index_apple=fruits.index('apple')
+print(index_apple)
